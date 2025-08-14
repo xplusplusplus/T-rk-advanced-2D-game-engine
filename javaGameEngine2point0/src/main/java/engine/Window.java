@@ -50,6 +50,10 @@ public class Window {
         }
     }
 
+    public static Scene getScene(){
+        return get().currentScene;
+    }
+
     public static Window get(){
         if (Window.window==null)
                 Window.window = new Window();

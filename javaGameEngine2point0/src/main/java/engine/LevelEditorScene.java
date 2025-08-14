@@ -67,7 +67,7 @@ public class LevelEditorScene extends Scene{
     public void init() {
         System.out.println("creating test obj");
         this.testObj = new GameObject("test object");
-        this.testObj.addComponent(new SpriteRenderer());
+        //this.testObj.addComponent();
         this.testObj.addComponent(new FontRenderer());
         addGameObjectToScene(testObj);
 
@@ -152,7 +152,7 @@ public class LevelEditorScene extends Scene{
         if (!firstTime){
             System.out.println("creating test obj2");
             GameObject go = new GameObject("game test2");
-            go.addComponent(new SpriteRenderer());
+            //go.addComponent(new SpriteRenderer());
             addGameObjectToScene(go);
             firstTime = true;
         }

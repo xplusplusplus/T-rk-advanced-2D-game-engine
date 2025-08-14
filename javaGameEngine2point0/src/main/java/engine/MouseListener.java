@@ -19,6 +19,7 @@ public class MouseListener {
         this.lastY = 0.0;
     }
 
+
     public static MouseListener get(){
         if (MouseListener.instance == null){
             MouseListener.instance = new MouseListener();
